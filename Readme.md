@@ -77,3 +77,5 @@ Spotify-Clone/
 GitHub: [@Patilanikett](https://github.com/Patilanikett)
 
 ## License
+
+This project is open source under the [MIT License](LICENSE). [Add a LICENSE file, or remove this section.]
